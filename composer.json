@@ -11,7 +11,7 @@
         "twig/twig": "^3.3",
         "symfony/asset": "^5.2",
         "symfony/filesystem": "^5.2",
-        "symfony/yaml": "^5.2",
+        "symfony/yaml": "^8.2",
         "knplabs/github-api": "^3.12",
         "erusev/parsedown": "^1.8",
         "ext-fileinfo": "*",
